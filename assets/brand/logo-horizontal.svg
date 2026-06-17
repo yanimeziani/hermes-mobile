@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" role="img" aria-label="Irielle">
+  <title>Irielle</title>
+  <desc>Horizontal lockup, ink-on-cream surface. Mesh-gradient filled mark, heavy tripod strokes.</desc>
+  <defs>
+    <!-- Mesh-style radial gradient stack: 3 overlapping radial gradients to fake a mesh fill -->
+    <radialGradient id="meshA" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#1D7C78" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#125552" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="meshB" cx="80%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#2A9B96" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1D7C78" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="meshC" cx="20%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#83D2C8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1D7C78" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreFill" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#83D2C8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- === TRIPOD MARK (left side) — FILLED === -->
+  <g transform="translate(80 80)">
+    <!-- Mesh-filled circle: 3 stacked radial gradients on a single disk -->
+    <circle r="68" fill="url(#meshA)"/>
+    <circle r="68" fill="url(#meshB)"/>
+    <circle r="68" fill="url(#meshC)"/>
+    <!-- Subtle inner ring (cream, low opacity for depth) -->
+    <circle r="56" fill="none" stroke="#F7F6F3" stroke-opacity="0.16" stroke-width="1"/>
+    <!-- Counter-rotating ring (mint, dashed, prominent) -->
+    <circle r="40" fill="none" stroke="#83D2C8" stroke-opacity="0.85" stroke-width="1.8" stroke-dasharray="3 4"/>
+
+    <!-- Vertical light ray (cream, from above) -->
+    <rect x="-3" y="-78" width="6" height="56" fill="#F7F6F3" opacity="0.95" rx="3"/>
+    <!-- Amber accent dot (top, sitting on the ray) -->
+    <circle cx="0" cy="-78" r="3.5" fill="#B96F15"/>
+
+    <!-- Tripod legs — THICK strokes for visibility -->
+    <g stroke="#F7F6F3" stroke-width="3.2" stroke-linecap="round" fill="none">
+      <line x1="-50" y1="52" x2="-2" y2="14"/>
+      <line x1="50" y1="52" x2="2" y2="14"/>
+      <line x1="0" y1="54" x2="0" y2="14"/>
+    </g>
+    <!-- Crossbar (thicker) -->
+    <line x1="-32" y1="36" x2="32" y2="36" stroke="#F7F6F3" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.9"/>
+
+    <!-- Central core (glowing white-cream disc on top of the mesh) -->
+    <circle r="22" fill="url(#coreFill)"/>
+    <circle r="5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- === WORDMARK (right side) === -->
+  <g font-family="'Instrument Serif', 'Times New Roman', Times, serif" fill="#0C0D0E">
+    <text x="186" y="120" font-size="120" font-style="italic" font-weight="400" letter-spacing="-2">I</text>
+    <text x="252" y="118" font-family="'Inter', -apple-system, sans-serif" font-size="64" font-weight="600" letter-spacing="6" fill="#1D7C78">RIELLE</text>
+  </g>
+
+  <!-- Teal rule (channel line) under wordmark -->
+  <line x1="186" y1="142" x2="560" y2="142" stroke="#1D7C78" stroke-width="1.2" stroke-opacity="0.32"/>
+</svg>

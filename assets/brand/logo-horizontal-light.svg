@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" role="img" aria-label="Irielle">
+  <title>Irielle</title>
+  <desc>Horizontal lockup, cream-on-ink (dark surface variant). Mesh-gradient mark on dark.</desc>
+  <defs>
+    <radialGradient id="meshAD" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#83D2C8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#1D7C78" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="meshBD" cx="80%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#83D2C8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="meshCD" cx="20%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#B96F15" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#83D2C8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreFillD" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#83D2C8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g transform="translate(80 80)">
+    <circle r="68" fill="url(#meshAD)"/>
+    <circle r="68" fill="url(#meshBD)"/>
+    <circle r="68" fill="url(#meshCD)"/>
+    <circle r="56" fill="none" stroke="#F7F6F3" stroke-opacity="0.25" stroke-width="1"/>
+    <circle r="40" fill="none" stroke="#F7F6F3" stroke-opacity="0.85" stroke-width="1.8" stroke-dasharray="3 4"/>
+    <rect x="-3" y="-78" width="6" height="56" fill="#F7F6F3" opacity="0.95" rx="3"/>
+    <circle cx="0" cy="-78" r="3.5" fill="#B96F15"/>
+    <g stroke="#F7F6F3" stroke-width="3.2" stroke-linecap="round" fill="none">
+      <line x1="-50" y1="52" x2="-2" y2="14"/>
+      <line x1="50" y1="52" x2="2" y2="14"/>
+      <line x1="0" y1="54" x2="0" y2="14"/>
+    </g>
+    <line x1="-32" y1="36" x2="32" y2="36" stroke="#F7F6F3" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.95"/>
+    <circle r="22" fill="url(#coreFillD)"/>
+    <circle r="5" fill="#FFFFFF"/>
+  </g>
+
+  <g font-family="'Instrument Serif', 'Times New Roman', Times, serif" fill="#F7F6F3">
+    <text x="186" y="120" font-size="120" font-style="italic" font-weight="400" letter-spacing="-2">I</text>
+    <text x="252" y="118" font-family="'Inter', -apple-system, sans-serif" font-size="64" font-weight="600" letter-spacing="6" fill="#83D2C8">RIELLE</text>
+  </g>
+
+  <line x1="186" y1="142" x2="560" y2="142" stroke="#83D2C8" stroke-width="1.2" stroke-opacity="0.45"/>
+</svg>

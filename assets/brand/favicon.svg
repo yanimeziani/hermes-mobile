@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Irielle">
+  <title>Irielle</title>
+  <defs>
+    <radialGradient id="fM1" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1D7C78"/>
+      <stop offset="100%" stop-color="#125552"/>
+    </radialGradient>
+    <radialGradient id="fM2" cx="75%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#2A9B96" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1D7C78" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="url(#fM1)"/>
+  <rect width="64" height="64" rx="12" fill="url(#fM2)"/>
+  <circle cx="32" cy="32" r="5" fill="#FFFFFF"/>
+  <g stroke="#F7F6F3" stroke-width="2.2" stroke-linecap="round" fill="none">
+    <line x1="14" y1="46" x2="32" y2="32"/>
+    <line x1="50" y1="46" x2="32" y2="32"/>
+    <line x1="32" y1="48" x2="32" y2="32"/>
+  </g>
+  <line x1="22" y1="40" x2="42" y2="40" stroke="#F7F6F3" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.85"/>
+  <line x1="32" y1="6" x2="32" y2="22" stroke="#F7F6F3" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.9"/>
+  <circle cx="32" cy="6" r="2" fill="#B96F15"/>
+</svg>
